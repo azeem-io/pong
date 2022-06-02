@@ -1,5 +1,6 @@
 
 
+import utils.session
 import pygame
 
 from score import ScoreManager
